@@ -1,78 +1,114 @@
 // Fresh Juice Co. - JavaScript Functionality
 
-// Product data
+// Product data - Filipino Local Juices
 const products = [
     {
         id: 1,
-        name: "Orange Burst",
-        description: "Fresh squeezed oranges with a hint of natural sweetness. Rich in Vitamin C.",
-        price: 280,
-        image: "fas fa-glass-whiskey",
-        color: "#ff8c00",
+        name: "Calamansi Juice",
+        description: "Filipino lemonade made from fresh calamansi (Philippine lime). Tangy, sweet, and refreshing!",
+        price: 120,
+        image: "fas fa-lemon",
+        color: "#90EE90",
         category: "citrus"
     },
     {
         id: 2,
-        name: "Green Power",
-        description: "Kale, spinach, apple, and cucumber blend. Packed with nutrients and antioxidants.",
-        price: 390,
-        image: "fas fa-leaf",
-        color: "#28a745",
-        category: "green"
-    },
-    {
-        id: 3,
-        name: "Berry Blast",
-        description: "Mixed berries including strawberries, blueberries, and raspberries.",
-        price: 340,
-        image: "fas fa-seedling",
-        color: "#dc3545",
-        category: "berry"
-    },
-    {
-        id: 4,
-        name: "Tropical Paradise",
-        description: "Pineapple, mango, and coconut water. A taste of the tropics in every sip.",
-        price: 450,
-        image: "fas fa-sun",
-        color: "#ffc107",
+        name: "Buko Juice",
+        description: "Fresh young coconut water served chilled. Natural, hydrating, and packed with electrolytes.",
+        price: 100,
+        image: "fas fa-coconut",
+        color: "#8B4513",
         category: "tropical"
     },
     {
+        id: 3,
+        name: "Rambutan Juice",
+        description: "Sweet and exotic juice from fresh rambutan fruit. A tropical Filipino favorite!",
+        price: 180,
+        image: "fas fa-apple-alt",
+        color: "#FF6B6B",
+        category: "tropical"
+    },
+    {
+        id: 4,
+        name: "Avocado Shake",
+        description: "Creamy avocado blended with fresh milk and sugar. Rich, smooth, and delicious!",
+        price: 150,
+        image: "fas fa-seedling",
+        color: "#6B8E23",
+        category: "fruit"
+    },
+    {
         id: 5,
-        name: "Carrot Cleanse",
-        description: "Fresh carrots with ginger and lemon. Great for detox and immune support.",
-        price: 310,
+        name: "Carrot-Ginger Juice",
+        description: "Fresh carrots with ginger and calamansi. Great for immunity and natural energy boost!",
+        price: 130,
         image: "fas fa-carrot",
-        color: "#fd7e14",
+        color: "#FF8C00",
         category: "vegetable"
     },
     {
         id: 6,
-        name: "Apple Cinnamon",
-        description: "Crisp apples with warming cinnamon. Perfect for autumn days.",
-        price: 250,
-        image: "fas fa-apple-alt",
-        color: "#6f42c1",
-        category: "fruit"
+        name: "Dalandan Juice",
+        description: "Fresh Philippine orange juice. Sweet, tangy, and rich in Vitamin C!",
+        price: 140,
+        image: "fas fa-glass-whiskey",
+        color: "#FFA500",
+        category: "citrus"
     },
     {
         id: 7,
-        name: "Watermelon Cooler",
-        description: "Refreshing watermelon with mint. Hydrating and naturally sweet.",
-        price: 340,
-        image: "fas fa-water",
-        color: "#20c997",
-        category: "refreshing"
+        name: "Kangkong Juice",
+        description: "Nutritious water spinach juice with calamansi and honey. Healthy and refreshing!",
+        price: 160,
+        image: "fas fa-leaf",
+        color: "#228B22",
+        category: "vegetable"
     },
     {
         id: 8,
-        name: "Purple Punch",
-        description: "Purple grapes, blueberries, and acai. Antioxidant-rich superfood blend.",
-        price: 510,
-        image: "fas fa-grape",
-        color: "#6f42c1",
-        category: "superfood"
+        name: "Tawa-tawa Herbal Juice",
+        description: "Traditional herbal juice from tawa-tawa plant. Known for its health benefits!",
+        price: 170,
+        image: "fas fa-spa",
+        color: "#4CAF50",
+        category: "herbal"
+    },
+    {
+        id: 9,
+        name: "Guyabano Juice",
+        description: "Sweet and creamy soursop juice. Tropical taste with natural health benefits!",
+        price: 200,
+        image: "fas fa-pepper-hot",
+        color: "#98D8C8",
+        category: "tropical"
+    },
+    {
+        id: 10,
+        name: "Melon Juice",
+        description: "Fresh cantaloupe juice served ice cold. Sweet, refreshing, and naturally hydrating!",
+        price: 135,
+        image: "fas fa-circle",
+        color: "#FFB347",
+        category: "fruit"
+    },
+    {
+        id: 11,
+        name: "Buko Pandan",
+        description: "Young coconut with pandan flavor and sweetened milk. A Filipino classic drink!",
+        price: 145,
+        image: "fas fa-glass-martini",
+        color: "#7CB342",
+        category: "specialty"
+    },
+    {
+        id: 12,
+        name: "Malunggay Juice",
+        description: "Moringa leaves blended with calamansi. Superfood packed with vitamins and minerals!",
+        price: 155,
+        image: "fas fa-leaf",
+        color: "#2E7D32",
+        category: "vegetable"
     }
 ];
 

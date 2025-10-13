@@ -1,0 +1,16 @@
+Files to upload to GitHub:
+
+1. index.html (Main website file)
+2. styles.css (All styling and animations)
+3. script.js (All functionality and cart system)
+4. README.md (Project documentation)
+
+Instructions:
+1. Go to: https://github.com/hervvv20/Juice-Business-
+2. Click "uploading an existing file" 
+3. Drag and drop all 4 files above
+4. Commit message: "Add Fresh Juice Co. e-commerce website"
+5. Click "Commit changes"
+6. Go to Settings → Pages → Save
+
+Your website will be live at: https://hervvv20.github.io/Juice-Business-/
